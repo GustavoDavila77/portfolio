@@ -1,0 +1,58 @@
+---
+import type { Project } from '../types/index';
+
+interface Props {
+  project: Project;
+}
+
+const { project } = Astro.props;
+---
+
+<div class="group bg-slate-800 rounded-lg overflow-hidden hover:shadow-2xl hover:shadow-blue-500/20 transition duration-300 border border-slate-700 hover:border-blue-500">
+  <div class="h-48 overflow-hidden bg-gradient-to-br from-blue-500/20 to-blue-900/20">
+    {project.image && (
+      <img 
+        src={project.image} 
+        alt={project.title}
+        class="w-full h-full object-cover group-hover:scale-110 transition duration-300"
+      />
+    )}
+  </div>
+  <div class="p-6">
+    <h3 class="text-xl font-bold mb-2 group-hover:text-blue-400 transition">
+      {project.title}
+    </h3>
+    <p class="text-gray-400 mb-4 text-sm">
+      {project.description}
+    </p>
+    <div class="flex flex-wrap gap-2 mb-6">
+      {project.technologies.map((tech) => (
+        <span class="text-xs bg-blue-500/20 text-blue-400 px-3 py-1 rounded-full">
+          {tech}
+        </span>
+      ))}
+    </div>
+    <div class="flex gap-4">
+      {project.github && (
+        <a 
+          href={project.github}
+          target="_blank"
+          rel="noopener noreferrer"
+          class="flex-1 py-2 px-4 bg-blue-600 text-white rounded font-semibold hover:bg-blue-700 transition text-center text-sm"
+        >
+          GitHub
+        </a>
+      )}
+      {project.demo && (
+        <a 
+          href={project.demo}
+          target="_blank"
+          rel="noopener noreferrer"
+          class="flex-1 py-2 px-4 border border-blue-500 text-blue-400 rounded font-semibold hover:bg-blue-500 hover:text-slate-900 transition text-center text-sm"
+        >
+          Demo
+        </a>
+      )}
+    </div>
+  </div>
+</div>

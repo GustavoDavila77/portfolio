@@ -1,0 +1,46 @@
+---
+import '../styles/globals.css';
+
+import Header from '../components/Header.astro';
+import Hero from '../components/Hero.astro';
+import ProjectsSection from '../components/ProjectsSection.astro';
+import SkillsSection from '../components/SkillsSection.astro';
+import ContactSection from '../components/ContactSection.astro';
+import Footer from '../components/Footer.astro';
+import { profile } from '../data/profile';
+
+---
+
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="description" content={`${profile.name} - ${profile.title}`} />
+    <meta name="viewport" content="width=device-width" />
+    <meta name="generator" content={Astro.generator} />
+    
+    <!-- Open Graph -->
+    <meta property="og:title" content={`${profile.name} - ${profile.title}`} />
+    <meta property="og:description" content={profile.bio.split('\n')[0]} />
+    <meta property="og:type" content="website" />
+    <meta property="og:image" content={profile.avatar} />
+    
+    <!-- Twitter Card -->
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content={`${profile.name} - ${profile.title}`} />
+    <meta name="twitter:description" content={profile.bio.split('\n')[0]} />
+    <meta name="twitter:image" content={profile.avatar} />
+    
+    <title>{profile.name} - {profile.title}</title>
+    
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+  </head>
+  <body>
+    <Header />
+    <Hero />
+    <ProjectsSection />
+    <SkillsSection />
+    <ContactSection />
+    <Footer />
+  </body>
+</html>

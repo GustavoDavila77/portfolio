@@ -1,0 +1,52 @@
+import type { Project } from '../types/index';
+
+export const projects: Project[] = [
+  {
+    id: '1',
+    title: 'E-Commerce API',
+    description: 'API REST escalable para plataforma de comercio electrónico con autenticación JWT, gestión de productos, órdenes y pagos integrados.',
+    longDescription: 'Sistema completo de backend para una plataforma e-commerce con arquitectura MVC. Incluye autenticación de usuarios, gestión de inventario en tiempo real, procesamiento de pagos con Stripe y generación de reportes analíticos.',
+    technologies: ['Node.js', 'Express.js', 'TypeScript', 'PostgreSQL', 'JWT', 'Stripe API'],
+    github: 'https://github.com/GustavoDavila77/ecommerce-api',
+    demo: 'https://ecommerce-api-demo.vercel.app/docs',
+    image: 'https://images.unsplash.com/photo-1557821552-17105176677c?w=500&h=300&fit=crop',
+    featured: true,
+  },
+  {
+    id: '2',
+    title: 'Task Management System',
+    description: 'Aplicación backend para gestión colaborativa de tareas con websockets para actualizaciones en tiempo real y autorizaciones granulares.',
+    longDescription: 'Sistema de gestión de proyectos y tareas con soporte para colaboración en tiempo real. Implementa websockets para notificaciones instantáneas, control de acceso basado en roles y exportación de reportes en PDF.',
+    technologies: ['Node.js', 'Express.js', 'MongoDB', 'Socket.io', 'Redis', 'Jest'],
+    github: 'https://github.com/GustavoDavila77/task-management',
+    image: 'https://images.unsplash.com/photo-1454165804606-c3d57bc86b40?w=500&h=300&fit=crop',
+    featured: true,
+  },
+  {
+    id: '3',
+    title: 'Microservicios de Logística',
+    description: 'Arquitectura de microservicios para sistema de logística con Docker, orquestación de contenedores y mensajería asíncrona con RabbitMQ.',
+    longDescription: 'Conjunto de microservicios independientes para gestión de inventario, envíos y tracking. Implementa comunicación asíncrona, cache distribuido y monitoreo con Prometheus.',
+    technologies: ['Node.js', 'Docker', 'Kubernetes', 'RabbitMQ', 'PostgreSQL', 'Prometheus'],
+    github: 'https://github.com/GustavoDavila77/logistics-microservices',
+    image: 'https://images.unsplash.com/photo-1552664730-d307ca884978?w=500&h=300&fit=crop',
+  },
+  {
+    id: '4',
+    title: 'Social Media Analytics Dashboard',
+    description: 'Backend para dashboard de analíticos que procesa datos de múltiples plataformas sociales con agregación en tiempo real y visualizaciones.',
+    longDescription: 'API que recolecta métricas de redes sociales, las procesa y genera insights analíticos. Incluye scheduled jobs, caché inteligente y webhooks para notificaciones de eventos.',
+    technologies: ['Node.js', 'TypeScript', 'MongoDB', 'Redis', 'Bull', 'Axios'],
+    github: 'https://github.com/GustavoDavila77/social-analytics',
+    image: 'https://images.unsplash.com/photo-1551288049-bebda4e38f71?w=500&h=300&fit=crop',
+  },
+  {
+    id: '5',
+    title: 'Authentication Service',
+    description: 'Servicio de autenticación y autorización reutilizable con OAuth2, refresh tokens y gestión de sesiones distribuidas.',
+    longDescription: 'Servicio central de auth que proporciona endpoints para login, registro, refresh de tokens y validación de permisos. Implementa rate limiting, 2FA y auditoria de accesos.',
+    technologies: ['Node.js', 'Express.js', 'TypeScript', 'PostgreSQL', 'JWT', 'Bcrypt'],
+    github: 'https://github.com/GustavoDavila77/auth-service',
+    image: 'https://images.unsplash.com/photo-1633356122544-f134324ef6db?w=500&h=300&fit=crop',
+  },
+];
